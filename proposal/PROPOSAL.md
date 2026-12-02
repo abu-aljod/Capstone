@@ -25,15 +25,16 @@ Inviting people is the easy part of an event; the hard part starts after "I'll b
 I will keep track of the following information, and each piece connects to an event or a user:
 
 | Table | What it stores |
-
+|---|---|
 | users | name, email, password (stored securely), neighborhood, whether they have a car |
 | events | host, title, event type, date, time, location, description |
-| event_neighborhoods | the neighborhoods the host sets for an event, people in the neighbrohoods |
+| event_neighborhoods | the neighborhoods the host sets for an event |
 | invitations | which user is invited to which event, and their response |
 | ride_offers | event, driver, neighborhood, seats, pickup spot, departure time |
 | ride_requests | passenger, which ride offer, status (pending, accepted, declined) |
 | items | event, item name, link for where to get it, who volunteered, whether it was brought |
 | schedule_steps | event, time, what to do |
+| reminders | which user, which event or item, message, when it was sent |
 
 One user can host many events, and many users can be invited to many events. Each event has its own rides, items and schedule. For large events, the map, activities and hotels come from outside APIs and don't need to be stored.
 
